@@ -13,6 +13,18 @@ Click **Reload** on the extension card after changing files, then refresh the Li
 
 Live research uses the documented local [Sign in with ChatGPT](https://developers.openai.com/siwc/token-sharing-open-source/sign-in) flow and depends on the selected account's model and web-search availability. The helper listens only on this computer. Chrome and the helper send the company, job title, and location to OpenAI for research. The project uses no API key.
 
+## Set up with Codex
+
+Open Codex in the ChatGPT desktop app, choose **This computer**, and paste this prompt:
+
+```text
+Help me set up H1B Checker from https://github.com/diweic/h1b-checker-chrome on this computer.
+
+Follow the README. Download the repo if I don't have it, check for Node.js 22 or newer, run npm test, and start the local helper with npm start. Tell me the exact extension folder to select in Chrome's Load unpacked dialog and which terminal to leave open.
+
+I'll load the extension in my own Chrome, choose Continue with ChatGPT, and run one real LinkedIn sponsorship check. Use only my ChatGPT subscription through the local helper. Do not use an API key, deploy anything, or edit the project. If setup gets stuck, tell me which step failed and what I need to do.
+```
+
 ## Manual check
 
 - Open two different LinkedIn listings with the panel open. Confirm the panel follows the selected job.
