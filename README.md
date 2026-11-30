@@ -15,14 +15,18 @@ Live research uses the documented local [Sign in with ChatGPT](https://developer
 
 ## Set up with Codex
 
-Open Codex in the ChatGPT desktop app, choose **This computer**, and paste this prompt:
+New to Chrome extensions? Open Codex in the ChatGPT desktop app, choose **This computer**, and copy the prompt below into a new chat.
 
 ```text
-Help me set up H1B Checker from https://github.com/diweic/h1b-checker-chrome on this computer.
+Please help me get H1B Checker working on this computer: https://github.com/diweic/h1b-checker-chrome
 
-Follow the README. Download the repo if I don't have it, check for Node.js 22 or newer, run npm test, and start the local helper with npm start. Tell me the exact extension folder to select in Chrome's Load unpacked dialog and which terminal to leave open.
+I've never installed a Chrome extension from a folder or used a terminal. Do the computer steps you can do for me. When I need to do something, give me one step at a time, tell me exactly where to click and what I should see, then wait for me to tell you what happened. If I need to type a command, tell me where to paste it and give it to me ready to copy.
 
-I'll load the extension in my own Chrome, choose Continue with ChatGPT, and run one real LinkedIn sponsorship check. Use only my ChatGPT subscription through the local helper. Do not use an API key, deploy anything, or edit the project. If setup gets stuck, tell me which step failed and what I need to do.
+1. Get the project onto my computer and follow its README. Check whether Node.js 22 or newer is installed. If it's missing, help me install it. Run the project's checks, start the local helper, and tell me which window or tab to leave open. The helper is the little program that lets the extension do research.
+2. Walk me through opening chrome://extensions in desktop Chrome, turning on Developer mode, and clicking Load unpacked. Give me the exact path to the extension folder I need to select. Wait for me to confirm H1B Checker appears in Chrome.
+3. Help me open a LinkedIn job and find Check for H‑1B. Walk me through Continue with ChatGPT so I can sign in myself. Have me confirm the company and job title, click Research sponsorship, and open an evidence link to check that it works.
+
+Use my existing ChatGPT subscription. Don't ask me for an API key, deploy anything, or change the project files. If something goes wrong, help me fix that step before moving on.
 ```
 
 ## Manual check
