@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "H1B Checker",
+  "version": "0.1.0",
+  "minimum_chrome_version": "116",
+  "description": "Research H-1B sponsorship for the current LinkedIn job.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAluEcMt6nFdUCbSFpvNuwk1uCBQmr9hJ2bdHFowC6jM6itKOP7bal1RUP3009WkABazjoT18eCRx8cR7cjS7QdT3QRQwgbCaJY5KW1q27VRVJcaLntuZXbBfNfXFLS58tLVGoEY6DpzNE7E4a1Dr9Gjaywa2QEBVeW7qhlN+WjrBVB1hYCsKskD9KK7zsFj8iUrcoirv4IX+8ttohVks54sE3QXwwGaex1/EzoNl65maHa45w9E+yXCrRT3cg+VIZwJhuKzllZO3ZnfFwDrrZTYQnV0M61ekJAslL2+ysix1941bJ1PXKP2bRzAmB+SL1vFqYYfPCRGISKuf8+Ok4iwIDAQAB",
+  "permissions": [
+    "sidePanel",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://www.linkedin.com/jobs/*",
+    "http://127.0.0.1/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.linkedin.com/*"],
+      "js": ["linkedin-launcher.js"]
+    }
+  ],
+  "action": {
+    "default_title": "H1B Checker"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  }
+}

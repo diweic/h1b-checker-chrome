@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>H1B Checker</title>
+  <style>
+    :root { color-scheme: light dark; font: 14px system-ui, sans-serif; }
+    * { box-sizing: border-box; }
+    body { width: 100%; margin: 0; padding: 18px; color: CanvasText; background: Canvas; }
+    h1 { margin: 0; font-size: 19px; }
+    h2 { margin: 18px 0 8px; font-size: 14px; }
+    p { margin: 7px 0; line-height: 1.4; }
+    a { color: LinkText; }
+    button { font: inherit; }
+    button { border: 0; border-radius: 8px; padding: 8px 12px; color: white; background: #1769e0; cursor: pointer; }
+    button.secondary { color: CanvasText; background: color-mix(in srgb, CanvasText 10%, Canvas); }
+    button:disabled { opacity: .55; cursor: default; }
+    #job { margin-bottom: 14px; }
+    #title, .muted { color: color-mix(in srgb, CanvasText 62%, Canvas); }
+    #status { padding: 12px; border-radius: 10px; background: color-mix(in srgb, CanvasText 7%, Canvas); }
+    #status.researching::before {
+      content: "";
+      display: inline-block;
+      width: 12px;
+      height: 12px;
+      margin-right: 8px;
+      border: 2px solid color-mix(in srgb, CanvasText 22%, Canvas);
+      border-top-color: #1769e0;
+      border-radius: 50%;
+      vertical-align: -2px;
+      animation: spin .8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { #status.researching::before { animation: none; } }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    #answer { margin-top: 14px; }
+    .badge { display: inline-block; padding: 5px 9px; border-radius: 999px; font-weight: 700; text-transform: uppercase; }
+    .yes { color: #086c38; background: #d9f5e6; }
+    .no { color: #a51d2d; background: #fde1e5; }
+    .unsure { color: #805500; background: #fff0c2; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: 6px 0; border-bottom: 1px solid color-mix(in srgb, CanvasText 12%, Canvas); text-align: left; vertical-align: top; }
+    td:last-child { text-align: right; }
+    ul { margin: 6px 0; padding-left: 20px; }
+    li { margin: 8px 0; line-height: 1.35; }
+    [hidden] { display: none !important; }
+  </style>
+  <script src="sidepanel.js" type="module"></script>
+</head>
+<body>
+  <header>
+    <h1>H1B Checker</h1>
+    <p id="account" class="muted" role="status"></p>
+    <div class="actions">
+      <button id="sign-in" type="button" hidden>Continue with ChatGPT</button>
+      <button id="sign-out" class="secondary" type="button" hidden>Sign out</button>
+      <a id="usage" href="https://chatgpt.com/settings/usage" target="_blank" rel="noopener noreferrer" hidden>Manage usage</a>
+    </div>
+  </header>
+
+  <section id="job" hidden>
+    <h2 id="company"></h2>
+    <div id="title"></div>
+  </section>
+
+  <div id="status" role="status">Reading the LinkedIn job…</div>
+
+  <div class="actions">
+    <button id="research" type="button" hidden>Research sponsorship</button>
+    <button id="cancel" class="secondary" type="button" hidden>Cancel</button>
+    <button id="retry" type="button" hidden>Try again</button>
+  </div>
+
+  <main id="answer" hidden>
+    <span id="verdict" class="badge"></span>
+    <p id="summary"></p>
+    <section id="filings" hidden>
+      <h2>Recent filings</h2>
+      <table><tbody id="filing-rows"></tbody></table>
+    </section>
+    <section id="evidence" hidden>
+      <h2>Evidence</h2>
+      <ul id="evidence-list"></ul>
+    </section>
+    <section id="limitations" hidden>
+      <h2>What remains uncertain</h2>
+      <ul id="limitation-list"></ul>
+    </section>
+  </main>
+</body>
+</html>

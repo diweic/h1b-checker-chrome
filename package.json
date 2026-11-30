@@ -1,0 +1,11 @@
+{
+  "name": "h1bchecker-chrome",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node local/server.js",
+    "worker:dev": "wrangler dev --config worker/wrangler.jsonc",
+    "test": "node --test"
+  }
+}
