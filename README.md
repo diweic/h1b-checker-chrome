@@ -13,21 +13,33 @@ Click **Reload** on the extension card after changing files, then refresh the Li
 
 Live research uses the documented local [Sign in with ChatGPT](https://developers.openai.com/siwc/token-sharing-open-source/sign-in) flow and depends on the selected account's model and web-search availability. The helper listens only on this computer. Chrome and the helper send the company, job title, and location to OpenAI for research. The project uses no API key.
 
-## Set up with ChatGPT
+## Choose how to set up
 
-Open a regular ChatGPT chat. Paste the repository link and ask, “Can you walk me through installing this from scratch?” Or copy the full prompt below for more detailed guidance.
+| Where you're starting | What to do |
+| --- | --- |
+| **A chatbot** such as ChatGPT, Claude, or Gemini | Paste the prompt below. It can guide you through setup on your own computer. |
+| **A coding agent on your computer** such as Codex or an assistant in your editor or terminal | Paste the same prompt. It can do the steps it has access to and guide you through the rest. |
+| **An agent working in the cloud** | Paste the same prompt. It can inspect the project remotely and guide you through installing it on your computer. |
+| **GitHub or a copy you already downloaded** | Follow [Run on your computer](#run-on-your-computer), or paste the prompt below into any assistant for help. |
+
+### Copy-paste setup prompt
 
 ```text
-Help me install H1B Checker from https://github.com/diweic/h1b-checker-chrome. I've never installed a Chrome extension from a folder or used a terminal.
+Help me install H1B Checker on my computer: https://github.com/diweic/h1b-checker-chrome
 
-Read the README at that link. If you can't open it, ask me to paste the “Run on your computer” section. First ask whether I'm on Mac, Windows, or Linux. Then guide me through one step at a time. Tell me exactly what app to open, what to click or paste, and what I should see. Wait for me to confirm each step. I'll do the steps on my computer.
+Assume I'm new to terminals and Chrome extensions. Use this project's README. If you can't open the link or read my local copy, ask me to paste the “Run on your computer” section.
 
-1. Show me how to download the project from GitHub using Code → Download ZIP and unzip it. Help me check for Node.js 22 or newer and install it from the official Node.js website if needed.
-2. Show me how to open a terminal in the unzipped project folder. Help me find its actual location if needed. Tell me where to paste npm start, what message confirms it worked, and which window to leave open.
-3. Walk me through opening chrome://extensions in desktop Chrome, turning on Developer mode, and clicking Load unpacked. Help me select the extension folder inside the unzipped project. Wait for me to confirm H1B Checker appears.
-4. Help me open a LinkedIn job, find Check for H‑1B, and choose Continue with ChatGPT. I'll sign in myself. Have me confirm the job details, click Research sponsorship, and open an evidence link to check that it works.
+Figure out what you can do in this session. If you can work on my computer, use my existing project folder if I have one. Otherwise get a fresh copy. Do the local steps you can with my permission. If you're a chatbot, have limited tools, or are working in the cloud, guide me through any steps I need to do on my own computer. Ask what operating system I use and what I've already done if you don't know. Pick up from there.
 
-I want to use my existing ChatGPT subscription. I won't use an API key or set up a cloud account. If something goes wrong, help me fix that step before moving on.
+For any step I need to do myself, give me one instruction at a time. Name the app, say exactly where to click or paste, describe what I should see, and wait for my confirmation. If I need to run a command, give me the exact command and say where to paste it.
+
+Here's where I want to end up:
+1. I have the project on my computer and Node.js 22 or newer. If I don't have the project yet, show me how to get it, including the Download ZIP option. If I need Node.js, help me get it from its official website.
+2. The helper is running on my computer with npm start. Explain that this small program lets the extension do research, tell me how to recognize that it's ready, and tell me which terminal window to leave open.
+3. H1B Checker appears in desktop Chrome. Guide me through chrome://extensions → Developer mode → Load unpacked. Help me find and select the extension folder inside my copy of the project.
+4. I can open a LinkedIn job, click Check for H‑1B, and choose Continue with ChatGPT to sign in myself. Have me confirm the company and job title, click Research sponsorship, and open one evidence link from the result.
+
+Use my existing ChatGPT subscription. Keep the setup on my own computer. Don't ask me for an API key, deploy anything, or change the project files. If something gets stuck, help me fix that step before moving on.
 ```
 
 ## Manual check
