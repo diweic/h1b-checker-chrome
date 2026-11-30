@@ -4,22 +4,11 @@ H1B Checker researches whether the employer on a LinkedIn job listing sponsors H
 
 ## Choose how to set up
 
-| Where you're starting | How to proceed |
-| --- | --- |
-| **On your own** | Follow [Run on your computer](#run-on-your-computer). |
-| **With a chatbot** such as ChatGPT, Claude, or Gemini | Use the [setup prompt](#setup-prompt-for-an-ai-assistant) for step-by-step guidance. |
-| **With a coding agent** in an app, editor, or terminal | Use the [same prompt](#setup-prompt-for-an-ai-assistant). A local agent can handle steps it has access to. A cloud agent can guide you through the steps on your computer. |
-
-## Run on your computer
-
-You'll need desktop Chrome, Node.js 22 or newer, and a ChatGPT account eligible for [ChatGPT plan usage in apps](https://developers.openai.com/siwc/quickstart).
-
-1. **Download H1B Checker.** On GitHub, choose **Code → Download ZIP** and unzip it. If you already have a copy, open that folder.
-2. **Start the helper.** Open a terminal in the project folder and run `npm start`. Wait for **H1B Checker helper ready** and leave the terminal open.
-3. **Load the extension.** In Chrome, type `chrome://extensions` into the address bar. Turn on **Developer mode**, choose **Load unpacked**, and select the `extension` folder inside H1B Checker.
-4. **Research a job.** Open a LinkedIn listing and click **Check for H‑1B** on the right edge of the page. Choose **Continue with ChatGPT**, return to the side panel, and click **Research sponsorship**.
-
-If the button is missing on a tab that was already open, refresh LinkedIn. If you close the helper, run `npm start` and sign in again.
+| Where you're starting                                                       | How to proceed                                                                                                                                                                                              |
+| --------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **On your own**                                                       | Follow [Run on your computer](#run-on-your-computer).                                                                                                                                                        |
+| **With a AI chatbot** such as ChatGPT, Claude, or Gemini              | Copy-Paste the [setup prompt](#setup-prompt-for-an-ai-assistant) to your AI                                                                                                                                 |
+| **With a coding agent** in an desktop app, code  editor, or terminal | Copy-Paste the [setup prompt](#setup-prompt-for-an-ai-assistant) to your AI. <br />A local agent can handle steps it has access to. <br />A cloud agent can guide you through the steps on your computer. |
 
 ## Setup prompt for an AI assistant
 
@@ -34,6 +23,17 @@ If you can work on my computer, take the steps you can and guide me through the 
 
 I want to finish with H1B Checker open on a LinkedIn job and one real sponsorship result. I'll sign in myself with Continue with ChatGPT. Use my existing ChatGPT subscription and the local helper.
 ```
+
+## Run on your computer
+
+You'll need desktop Chrome, Node.js 22 or newer, and a ChatGPT account eligible for [ChatGPT plan usage in apps](https://developers.openai.com/siwc/quickstart).
+
+1. **Download H1B Checker.** On GitHub, choose **Code → Download ZIP** and unzip it. If you already have a copy, open that folder.
+2. **Start the helper.** Open a terminal in the project folder and run `npm start`. Wait for **H1B Checker helper ready** and leave the terminal open.
+3. **Load the extension.** In Chrome, type `chrome://extensions` into the address bar. Turn on **Developer mode**, choose **Load unpacked**, and select the `extension` folder inside H1B Checker.
+4. **Research a job.** Open a LinkedIn listing and click **Check for H‑1B** on the right edge of the page. Choose **Continue with ChatGPT**, return to the side panel, and click **Research sponsorship**.
+
+If the button is missing on a tab that was already open, refresh LinkedIn. If you close the helper, run `npm start` and sign in again.
 
 ## What is shared
 
